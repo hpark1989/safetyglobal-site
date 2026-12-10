@@ -1,3 +1,3 @@
-# safetyglobal.co.kr
+# safetyglobal-site
 
-주식회사 세이프티글로벌 홈페이지 (정적 사이트, GitHub Pages).
+Static website of SafetyGlobal Co., Ltd. (KO/EN). Plain HTML/CSS/JS, no build step needed to serve.
