@@ -257,3 +257,9 @@ img.fit { object-fit: contain !important; background: #fff !important; padding: 
 .page-head + .section { padding-top: 28px; }
 @media (max-width: 899px) { .hero-globe { width: 105%; right: -38%; top: 46%; opacity: .7; } }
 .pcards img.fit, .scard img.fit { border: 0; }
+/* image placeholder (products without published images) */
+.ph { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 4 / 3; background: #F3F5F3; border: 1px solid var(--line); border-radius: 12px; color: var(--mute); font-size: .92rem; letter-spacing: .01em; }
+.pcards .ph, .scard .ph, .prow-img .ph { aspect-ratio: 16 / 10; }
+.hero-fig-solo { min-height: 340px; }
+.hero-fig-solo .hero-globe { position: absolute; width: 100%; right: 0; top: 50%; transform: translateY(-50%); }
+@media (max-width: 899px) { .hero-fig-solo { min-height: 220px; } .hero-fig-solo .hero-globe { width: 80%; right: 10%; opacity: .8; } }
